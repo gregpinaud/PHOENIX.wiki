@@ -41,10 +41,12 @@ Copy the shortcut file in the Phoenix folder and you should now get this:
 
 ![image](https://github.com/user-attachments/assets/89397678-2577-4252-981e-727164da9830)
 
-Right click on the Anaconda Prompt shortcutfile , then on "_**Properties**_" and change the "_**start in**_" entry line to be the adress of your current Phoenix folder
+Right click on the Anaconda Prompt shortcutfile , then on "_**Properties**_" and change the "_**start in**_" entry line to be the adress of your current Phoenix folder:
+
 ![image](https://github.com/user-attachments/assets/4cc2c010-cb74-4822-8714-e5e884ab404b)
 
 For example  C:\HOTWIRE\PHOENIX_V1.1.0
+
 You are now ready to play.
 just click on Anaconda prompt to open a terminal, right in the Phoenix folder and loading the base environment of Anaconda.
 ![image](https://github.com/user-attachments/assets/4ed3d12b-e6c9-4cb6-9c33-a4d4c640aacf)
