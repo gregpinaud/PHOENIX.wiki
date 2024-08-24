@@ -25,7 +25,7 @@ Download the **Phoenix **zip file:
 go to https://github.com/gregpinaud/PHOENIX,  click on the green code button to get the download.zip compressed file.
 
 Uncompress everything as well as Ressources.7z in the same folder.
-You should have this folder architecture
+You should have this folder tree:
 
 ![image](https://github.com/user-attachments/assets/75efd865-f893-4efa-a1fa-7544e9ce4738)
 
