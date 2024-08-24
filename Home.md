@@ -14,13 +14,13 @@ The windows standalone .exe version of the code is not yet available but I'm wor
 
 So, in order to run the GUI on your computor, you need python installed and some package.
 
-The current latest version V1.1.0 of Phoenix is optimized with python 3 and if you want to run it without any issue I, first advise you install Anaconda that will tke care of all your fresh python environment.
+The current latest version V1.1.0 of Phoenix is optimized with python 3 and if you want to run it without any issue I, first advise you install **Anaconda **that will tke care of all your fresh python environment.
 
 Get the instalation package here:
 https://www.anaconda.com/download
 Launch the installation, it should run smoothly as you don't need anything else.
 
-Download the phoenix zip file: 
+Download the **Phoenix **zip file: 
 go to https://github.com/gregpinaud/PHOENIX,  click on the green code button to get the download.zip compressed file.
 
 Uncompress everything as well as Ressources.7z in the same folder.
@@ -28,5 +28,20 @@ You should have this folder architecture
 
 ![image](https://github.com/user-attachments/assets/75efd865-f893-4efa-a1fa-7544e9ce4738)
 
+Find the location of the Anaconda Prompt. Just look for the Anaconda prompt in the windows  left hand side research bar:
+![image](https://github.com/user-attachments/assets/ea2e1a2e-d408-4e71-8431-cf9e61606f8e)
+
+it should be somewhere here: 
+C:\Users\your_machine\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Anaconda3 (64-bit)
+
+![image](https://github.com/user-attachments/assets/1c933b1e-66d4-42a6-bd69-37dc5570d5b8)
+
+Copy the shortcut file in the Phoenix folder and you should now get this:
+
+![image](https://github.com/user-attachments/assets/89397678-2577-4252-981e-727164da9830)
+
+Right click on the Anaconda Prompt shortcutfile , properties and change the "start in " entry line to be the adress of your current Phoenix folder
+![image](https://github.com/user-attachments/assets/4cc2c010-cb74-4822-8714-e5e884ab404b)
+For example  c:\HOTWIRE\PHOENIX_V1.1.0
 
 
