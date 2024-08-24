@@ -48,11 +48,12 @@ Right click on the Anaconda Prompt shortcutfile , then on "_**Properties**_" and
 For example  C:\HOTWIRE\PHOENIX_V1.1.0
 
 You are now ready to play.
-just click on Anaconda prompt to open a terminal, right in the Phoenix folder and loading the base environment of Anaconda.
+
+Just click on Anaconda prompt to open a terminal, right in the Phoenix folder and loading the base environment of Anaconda.
 ![image](https://github.com/user-attachments/assets/4ed3d12b-e6c9-4cb6-9c33-a4d4c640aacf)
 
-in the terminal type : python phoenix.py
-This should launch the first menu window of Phoenix:
+In the terminal type : python phoenix.py  
+Click enter to launch the first menu window of Phoenix:
 ![image](https://github.com/user-attachments/assets/da6ca856-5ad4-47c1-8878-1b372ed10dbb)
 
 Enjoy.
