@@ -1,14 +1,14 @@
-Welcome to the PHOENIX wiki!
+**Welcome to the PHOENIX wiki!**
 
 Phoenix is a simple python GUI for creating gcode file to feed GrBL5 Mega 5x that can control 4 axis hotwire machine.
-You can find a rapid demo here:
 
+You can find a rapid demo here:
 https://www.youtube.com/watch?v=mryH3B7E838
 
 As well as here for the hardware:
 https://www.youtube.com/watch?v=PIikCcjQFL0
 
-
+**Installation**
 How to install it ?
 The windows standalone .exe version of the code is not yet available but I'm working on it.
 
